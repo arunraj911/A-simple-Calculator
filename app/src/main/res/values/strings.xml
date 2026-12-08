@@ -1,0 +1,69 @@
+<resources>
+    <string name="app_name">Calq</string>
+
+    <!-- Navigation -->
+    <string name="nav_calculator">Calc</string>
+    <string name="nav_bmi">BMI</string>
+    <string name="nav_currency">Currency</string>
+    <string name="cd_theme_studio">Customize theme</string>
+
+    <!-- Calculator -->
+    <string name="calc_title">Calculator</string>
+    <string name="calc_history_title">Recent</string>
+    <string name="calc_history_clear">Clear</string>
+    <string name="calc_history_empty">No calculations yet</string>
+    <string name="calc_error_divide_zero">Cannot divide by zero</string>
+    <string name="calc_error_invalid">Invalid expression</string>
+    <string name="cd_backspace">Backspace</string>
+    <string name="cd_history_toggle">Toggle recent history</string>
+    <string name="cd_copy_result">Copy result</string>
+    <string name="copied_to_clipboard">Copied to clipboard</string>
+
+    <!-- BMI -->
+    <string name="bmi_title">BMI Calculator</string>
+    <string name="bmi_metric">Metric</string>
+    <string name="bmi_imperial">Imperial</string>
+    <string name="bmi_weight_kg">Weight (kg)</string>
+    <string name="bmi_weight_lbs">Weight (lbs)</string>
+    <string name="bmi_height_cm">Height (cm)</string>
+    <string name="bmi_height_ft">Feet</string>
+    <string name="bmi_height_in">Inches</string>
+    <string name="bmi_category_underweight">Underweight</string>
+    <string name="bmi_category_normal">Healthy Weight</string>
+    <string name="bmi_category_overweight">Overweight</string>
+    <string name="bmi_category_obese">Obesity</string>
+    <string name="bmi_healthy_range">Healthy weight for your height</string>
+    <string name="bmi_note_disclaimer">BMI is a general screening indicator and does not measure body fat directly.</string>
+
+    <!-- Currency -->
+    <string name="currency_title">Currency</string>
+    <string name="currency_amount">Amount</string>
+    <string name="currency_from">From</string>
+    <string name="currency_to">To</string>
+    <string name="currency_swap">Swap currencies</string>
+    <string name="currency_refresh">Refresh rates</string>
+    <string name="currency_search_hint">Search code or currency name</string>
+    <string name="currency_select_title">Select Currency</string>
+    <string name="currency_rates_live">Live rates</string>
+    <string name="currency_rates_cached">Cached rates</string>
+    <string name="currency_rates_loading">Updating rates…</string>
+    <string name="currency_rates_error">Unable to fetch live rates. Check connection and tap refresh.</string>
+    <string name="currency_manual_rate_label">Custom rate override</string>
+    <string name="currency_manual_rate_hint">Enter rate</string>
+    <string name="currency_reset_live_rate">Use live rate</string>
+
+    <!-- Theme Studio -->
+    <string name="theme_studio_title">Theme Studio</string>
+    <string name="theme_mode_label">Appearance</string>
+    <string name="theme_mode_system">System</string>
+    <string name="theme_mode_light">Light</string>
+    <string name="theme_mode_dark">Dark</string>
+    <string name="theme_palette_label">Color Palette</string>
+    <string name="theme_key_shape_label">Keypad Shape</string>
+    <string name="theme_shape_pill">Pill</string>
+    <string name="theme_shape_squircle">Squircle</string>
+    <string name="theme_shape_circle">Circle</string>
+    <string name="theme_haptics_label">Key Haptic Feedback</string>
+    <string name="theme_haptics_desc">Subtle vibration on keypad taps</string>
+    <string name="theme_done">Done</string>
+</resources>

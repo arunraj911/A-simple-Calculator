@@ -1,0 +1,6 @@
+{
+  "name": "Calq",
+  "description": "Lightweight precision calculator with customizable themes, BMI calculator, and live currency converter.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
